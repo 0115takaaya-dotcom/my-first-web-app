@@ -1,0 +1,9 @@
+{
+  "max_replies_per_run": 5,
+  "max_replies_per_day": 20,
+  "max_posts_per_day": 2,
+  "min_seconds_between_actions": 60,
+  "max_seconds_between_actions": 180,
+  "only_reply_within_days": 3,
+  "check_last_n_posts": 10
+}
